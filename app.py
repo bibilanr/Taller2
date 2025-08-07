@@ -19,8 +19,9 @@ server = app.server
 app.config.suppress_callback_exceptions = True
 
 
-# Load data from csv
+# Load data from cdv
 # modificación para probar la rama
+# modificación para probar la sync remota
 def load_data():
     # Cargar el archivo CSV
     df = pd.read_csv('datos_energia.csv')
